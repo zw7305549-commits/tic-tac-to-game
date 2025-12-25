@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <title>圈圈叉叉</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div id="modeSelect">
+    <h2>選擇遊戲模式</h2>
+    <button id="pvpBtn" class="modeBtn">玩家 vs 玩家</button>
+    <button id="aiBtn" class="modeBtn">玩家 vs 電腦</button>
+  </div>
+
+  <div id="gameContainer" style="display: none;">
+    <h1 id="status">輪到 X</h1>
+
+    <div id="board">
+      <!-- 9 個格子 -->
+      <div class="cell" data-index="0"></div>
+      <div class="cell" data-index="1"></div>
+      <div class="cell" data-index="2"></div>
+      <div class="cell" data-index="3"></div>
+      <div class="cell" data-index="4"></div>
+      <div class="cell" data-index="5"></div>
+      <div class="cell" data-index="6"></div>
+      <div class="cell" data-index="7"></div>
+      <div class="cell" data-index="8"></div>
+    </div>
+
+    <button id="restart">重新開始</button>
+  </div>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
